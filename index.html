@@ -18,7 +18,7 @@ const roh = async (n, takt) => {
     const auf = async d => new Uint8Array(await crypto.subtle.decrypt({name: "AES-CTR", counter: d.slice(0, 16), length: 128}, k, d.subarray(16)));
     const s = await roh("stand.bin"), n = s[0] << 8 | s[1], app = JSON.parse(new TextDecoder().decode(await auf(s.subarray(2 + n)))).app;
     if (!/^app-\d+\.bin$/.test(app.datei)) throw Error("Name");
-    $("t").textContent = "Arkudi " + app.name; sag((app.neu ? app.neu + " " : "") + "Das sind " + Math.round(app.groesse / 1e6) + " Megabyte."); $("b").hidden = false;
+    $("t").textContent = "Arkudi " + app.name; sag((app.neu ? app.neu + " " : "") + "Das sind " + Math.round(app.groesse / 1e6) + " Megabyte. Dein Browser wird gleich fragen, ob du die Datei trotzdem laden willst. Das fragt er bei jeder App, die nicht aus dem Play Store kommt."); $("b").hidden = false;
     $("b").onclick = async () => {
       $("b").disabled = true; $("p").hidden = false; sag("Ich lade. Lass diese Seite bitte offen.");
       try {
