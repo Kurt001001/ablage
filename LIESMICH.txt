@@ -1,0 +1,5 @@
+Texte der deutschen Wikipedia (ohne Bilder), umgewandelt in ein eigenes Dateiformat und in Stücke geteilt.
+Stand August 2025, fehlende Artikel aus einem Abzug vom Oktober 2026 ergänzt. Lange Listen und selten verlinkte Artikel sind gekürzt.
+Autoren: die Mitwirkenden der Wikipedia, nachzulesen unter https://de.wikipedia.org beim jeweiligen Artikel (Versionsgeschichte).
+Lizenz: Creative Commons Namensnennung, Weitergabe unter gleichen Bedingungen 4.0 (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/deed.de
+Aufbereitete Quellen: huggingface.co/datasets/HuggingFaceFW/finewiki und huggingface.co/datasets/ffatty/plaintext-wikipedia-full-german
